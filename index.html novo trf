@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TS5WDDZ5F3"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-TS5WDDZ5F3');
+</script>
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TRF Uniformes | Uniformes personalizados em BH e todo o Brasil</title>
+<meta name="description" content="Uniformes personalizados para empresas de diversos segmentos. Atendimento próximo, do primeiro contato à entrega. BH, região metropolitana e todo o Brasil.">
+<link rel="icon" type="image/png" href="imagens/trf_logo.png">
+<meta property="og:title" content="TRF Uniformes">
+<meta property="og:description" content="Uniformes personalizados com atendimento próximo. BH e todo o Brasil.">
+<meta property="og:image" content="imagens/equipe.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&amp;family=Inter:wght@400;500;600&amp;family=Oswald:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#14203B}
+a{color:inherit}a:hover{opacity:.85}
+@keyframes trf-roll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.trf-track{animation:trf-roll 28s linear infinite}
+.trf-marquee:hover .trf-track{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.trf-track{animation:none}}
+@media (max-width:760px){.trf-nav{display:none!important}.trf-hero h1{font-size:34px!important;letter-spacing:-1px!important}}
+</style>
+<style>html{scroll-behavior:smooth;scroll-padding-top:80px}</style>
+</head>
+<body>
+<div style="background:#ffffff;min-height:100vh">
+
+<header style="position:sticky;top:0;z-index:10;background:#172A50;color:#fff;box-shadow:0 1px 0 rgba(255,255,255,.08)">
+<div style="max-width:1240px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap">
+<a href="#inicio" aria-label="TRF Uniformes – início" style="display:block;line-height:0"><img src="imagens/trf_logo_branco.png" alt="TRF Uniformes" style="height:48px;width:auto;display:block"></a>
+<nav class="trf-nav" style="display:flex;gap:28px;font-size:15px">
+<a href="#sobre" style="text-decoration:none">Sobre nós</a>
+<a href="#como" style="text-decoration:none">Como funciona</a>
+<a href="#portfolio" style="text-decoration:none">Portfólio</a>
+<a href="#depoimentos" style="text-decoration:none">Depoimentos</a>
+</nav>
+<a href="https://wa.me/5531990694009?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20TRF%20Uniformes%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener" style="text-decoration:none;background:#ffffff;color:#172A50;font-weight:700;padding:12px 20px;border-radius:999px;font-size:15px">Fale conosco</a>
+</div>
+</header>
+
+<section id="inicio" class="trf-hero" style="background:#172A50;color:#fff;padding:104px 24px 112px">
+<div style="max-width:1000px;margin:0 auto;display:flex;flex-direction:column;align-items:center;text-align:center;gap:24px">
+<p style="margin:0;font-size:14px;font-weight:600;letter-spacing:1.2px;text-transform:uppercase;color:#c9ccd6">Uniformes para empresas · BH e todo o Brasil</p>
+<h1 style="margin:0;font-family:Archivo,sans-serif;font-weight:900;font-size:72px;line-height:1.02;letter-spacing:-2px;text-wrap:balance">O profissionalismo da sua empresa começa pelo uniforme.</h1>
+<p style="margin:0;font-size:17px;line-height:1.6;color:#d9dbe2;max-width:640px">Há mais de 10 anos no mercado e com confecção própria, desenvolvemos, produzimos e acompanhamos os uniformes da sua empresa com padrão de qualidade, prazos cumpridos e atendimento dedicado. Nota fiscal para CNPJ, pagamento faturado e pedidos a partir de 15 peças.</p>
+<div style="display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:10px">
+<a href="https://wa.me/5531990694009?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20TRF%20Uniformes%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener" style="text-decoration:none;background:#ffffff;color:#172A50;font-weight:700;padding:16px 26px;border-radius:999px;font-size:16px">Quero meu orçamento agora</a>
+<a href="#portfolio" style="text-decoration:none;border:2px solid #ffffff;color:#fff;font-weight:600;padding:14px 24px;border-radius:999px;font-size:16px">Ver portfólio</a>
+</div>
+</div>
+</section>
+
+<section aria-label="Segmentos atendidos" style="background:#F2F4F8;padding:64px 24px">
+<div style="max-width:1240px;margin:0 auto;text-align:center">
+<h2 style="margin:0 0 8px;font-family:Archivo,sans-serif;font-weight:900;font-size:36px;letter-spacing:-1px;color:#172A50">Atendemos empresas de diversos setores</h2>
+<p style="margin:0 0 32px;font-size:17px;color:#444">Uniformes desenvolvidos para a rotina de cada operação.</p>
+<ul style="list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:12px"><li style="flex:0 0 150px;box-sizing:border-box;background:#fff;border:1px solid #e4e6ec;border-radius:18px;padding:22px 12px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center"><span style="width:48px;height:48px;border-radius:14px;background:#172A50;color:#fff;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20h20"/><path d="M4 20V10l5 3v-3l5 3V5h5v15"/></svg></span><span style="font-family:Archivo,sans-serif;font-weight:700;font-size:16px;color:#172A50">Indústrias</span></li><li style="flex:0 0 150px;box-sizing:border-box;background:#fff;border:1px solid #e4e6ec;border-radius:18px;padding:22px 12px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center"><span style="width:48px;height:48px;border-radius:14px;background:#172A50;color:#fff;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="1"/><path d="M9 6h1M14 6h1M9 10h1M14 10h1M9 14h1M14 14h1"/><path d="M10 22v-4h4v4"/></svg></span><span style="font-family:Archivo,sans-serif;font-weight:700;font-size:16px;color:#172A50">Construtoras</span></li><li style="flex:0 0 150px;box-sizing:border-box;background:#fff;border:1px solid #e4e6ec;border-radius:18px;padding:22px 12px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center"><span style="width:48px;height:48px;border-radius:14px;background:#172A50;color:#fff;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21l10-10"/><path d="M14 3c3.5.5 6.5 3.5 7 7-2.5-1.5-5-2-7.5-1.5L10 5c1-1 2.5-2 4-2Z"/></svg></span><span style="font-family:Archivo,sans-serif;font-weight:700;font-size:16px;color:#172A50">Mineração</span></li><li style="flex:0 0 150px;box-sizing:border-box;background:#fff;border:1px solid #e4e6ec;border-radius:18px;padding:22px 12px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center"><span style="width:48px;height:48px;border-radius:14px;background:#172A50;color:#fff;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 6h13v10H1z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="5" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg></span><span style="font-family:Archivo,sans-serif;font-weight:700;font-size:16px;color:#172A50">Transportadoras</span></li><li style="flex:0 0 150px;box-sizing:border-box;background:#fff;border:1px solid #e4e6ec;border-radius:18px;padding:22px 12px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center"><span style="width:48px;height:48px;border-radius:14px;background:#172A50;color:#fff;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10Z"/></svg></span><span style="font-family:Archivo,sans-serif;font-weight:700;font-size:16px;color:#172A50">Segurança</span></li><li style="flex:0 0 150px;box-sizing:border-box;background:#fff;border:1px solid #e4e6ec;border-radius:18px;padding:22px 12px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center"><span style="width:48px;height:48px;border-radius:14px;background:#172A50;color:#fff;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span><span style="font-family:Archivo,sans-serif;font-weight:700;font-size:16px;color:#172A50">Facilities</span></li><li style="flex:0 0 150px;box-sizing:border-box;background:#fff;border:1px solid #e4e6ec;border-radius:18px;padding:22px 12px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center"><span style="width:48px;height:48px;border-radius:14px;background:#172A50;color:#fff;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></span><span style="font-family:Archivo,sans-serif;font-weight:700;font-size:16px;color:#172A50">Escritórios</span></li></ul>
+<p style="margin:24px 0 0;font-size:15px;color:#555">e outros segmentos</p>
+</div>
+</section>
+
+<section aria-label="Clientes" style="background:#ffffff;padding:40px 0;border-bottom:1px solid #e6e6e6">
+<p style="margin:0 0 22px;text-align:center;font-size:15px;color:#555">Empresas que vestem TRF</p>
+<div class="trf-marquee" style="overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)">
+<div class="trf-track" style="display:flex;gap:56px;width:max-content;align-items:center">
+<div role="img" aria-label="Grupo Dec Minas – Distribuição e Logística" style="flex:none;height:64px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;color:#355A92;line-height:1">
+<span style="font-family:Oswald,sans-serif;font-weight:700;font-size:30px;letter-spacing:0.5px">GRUPO DEC MINAS</span>
+<span style="font-family:Oswald,sans-serif;font-weight:600;font-size:13.4px;letter-spacing:0.6px;margin-top:3px">DISTRIBUIÇÃO E LOGÍSTICA</span>
+</div>
+<img src="imagens/declub.png" alt="Dec Lub" style="flex:none;height:72px;width:auto;display:block">
+<img src="imagens/shell.png" alt="Shell" style="flex:none;height:72px;width:auto;display:block">
+<img src="imagens/unilever.png" alt="Unilever" style="flex:none;height:72px;width:auto;display:block">
+<img src="imagens/gates.png" alt="Gates" style="flex:none;height:60px;width:auto;display:block">
+<div role="img" aria-label="Grupo Vidal Motos" style="flex:none;height:64px;display:flex;align-items:center;color:#355A92;font-family:Oswald,sans-serif;font-weight:700;font-size:30px;letter-spacing:0.5px;line-height:1">GRUPO VIDAL MOTOS</div>
+<div role="img" aria-label="APEMINAS" style="flex:none;height:64px;display:flex;align-items:center;color:#355A92;font-family:Oswald,sans-serif;font-weight:700;font-size:30px;letter-spacing:0.5px;line-height:1">APEMINAS</div>
+<div role="img" aria-label="Grupo Dec Minas – Distribuição e Logística" style="flex:none;height:64px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;color:#355A92;line-height:1">
+<span style="font-family:Oswald,sans-serif;font-weight:700;font-size:30px;letter-spacing:0.5px">GRUPO DEC MINAS</span>
+<span style="font-family:Oswald,sans-serif;font-weight:600;font-size:13.4px;letter-spacing:0.6px;margin-top:3px">DISTRIBUIÇÃO E LOGÍSTICA</span>
+</div>
+<img src="imagens/declub.png" alt="Dec Lub" style="flex:none;height:72px;width:auto;display:block">
+<img src="imagens/shell.png" alt="Shell" style="flex:none;height:72px;width:auto;display:block">
+<img src="imagens/unilever.png" alt="Unilever" style="flex:none;height:72px;width:auto;display:block">
+<img src="imagens/gates.png" alt="Gates" style="flex:none;height:60px;width:auto;display:block">
+<div role="img" aria-label="Grupo Vidal Motos" style="flex:none;height:64px;display:flex;align-items:center;color:#355A92;font-family:Oswald,sans-serif;font-weight:700;font-size:30px;letter-spacing:0.5px;line-height:1">GRUPO VIDAL MOTOS</div>
+<div role="img" aria-label="APEMINAS" style="flex:none;height:64px;display:flex;align-items:center;color:#355A92;font-family:Oswald,sans-serif;font-weight:700;font-size:30px;letter-spacing:0.5px;line-height:1">APEMINAS</div>
+</div>
+</div>
+</section>
+
+<section id="diferenciais" style="background:#F2F4F8;padding:80px 24px">
+<div style="max-width:1240px;margin:0 auto">
+<div style="display:flex;flex-wrap:wrap;gap:16px 48px;align-items:flex-end;justify-content:space-between;margin-bottom:36px">
+<h2 style="margin:0;font-family:Archivo,sans-serif;font-weight:900;font-size:44px;line-height:1.05;letter-spacing:-1px;color:#172A50;max-width:640px;text-wrap:balance">Por que empresas escolhem a TRF</h2>
+<p style="margin:0;font-size:17px;line-height:1.55;color:#444;max-width:440px">Tudo o que o seu time de compras precisa para uniformizar a equipe sem dor de cabeça.</p>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px">
+<div style="background:#fff;border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:16px;align-items:flex-start;border:1px solid #e4e6ec">
+<div style="width:48px;height:48px;border-radius:14px;background:#172A50;color:#fff;display:flex;align-items:center;justify-content:center;flex:none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg></div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<h3 style="margin:0;font-family:Archivo,sans-serif;font-size:19px;color:#172A50">Visita presencial em BH</h3>
+<p style="margin:0;font-size:15.5px;line-height:1.55;color:#444">Vamos até a sua empresa para entender a rotina da equipe e apresentar tecidos e modelos.</p>
+</div>
+</div>
+<div style="background:#fff;border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:16px;align-items:flex-start;border:1px solid #e4e6ec">
+<div style="width:48px;height:48px;border-radius:14px;background:#172A50;color:#fff;display:flex;align-items:center;justify-content:center;flex:none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17 17 3l4 4L7 21H3v-4Z"/><path d="m14 6 2 2M11 9l2 2M8 12l2 2"/></svg></div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<h3 style="margin:0;font-family:Archivo,sans-serif;font-size:19px;color:#172A50">Prova de tamanhos</h3>
+<p style="margin:0;font-size:15.5px;line-height:1.55;color:#444">Levamos a grade de tamanhos para cada colaborador provar antes da produção.</p>
+</div>
+</div>
+<div style="background:#fff;border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:16px;align-items:flex-start;border:1px solid #e4e6ec">
+<div style="width:48px;height:48px;border-radius:14px;background:#172A50;color:#fff;display:flex;align-items:center;justify-content:center;flex:none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.2c2.9.4 5 2.8 5 5.8"/></svg></div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<h3 style="margin:0;font-family:Archivo,sans-serif;font-size:19px;color:#172A50">Pedidos de 15 a 1.000+ peças</h3>
+<p style="margin:0;font-size:15.5px;line-height:1.55;color:#444">Do time pequeno à operação inteira, com o mesmo padrão de qualidade em cada peça.</p>
+</div>
+</div>
+<div style="background:#fff;border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:16px;align-items:flex-start;border:1px solid #e4e6ec">
+<div style="width:48px;height:48px;border-radius:14px;background:#172A50;color:#fff;display:flex;align-items:center;justify-content:center;flex:none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h8M9 17h6"/></svg></div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<h3 style="margin:0;font-family:Archivo,sans-serif;font-size:19px;color:#172A50">Nota fiscal para CNPJ</h3>
+<p style="margin:0;font-size:15.5px;line-height:1.55;color:#444">Emitimos nota fiscal em nome da sua empresa, do jeito que o seu financeiro precisa.</p>
+</div>
+</div>
+<div style="background:#fff;border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:16px;align-items:flex-start;border:1px solid #e4e6ec">
+<div style="width:48px;height:48px;border-radius:14px;background:#172A50;color:#fff;display:flex;align-items:center;justify-content:center;flex:none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg></div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<h3 style="margin:0;font-family:Archivo,sans-serif;font-size:19px;color:#172A50">Pagamento faturado</h3>
+<p style="margin:0;font-size:15.5px;line-height:1.55;color:#444">Condições de pagamento faturado para empresas, com previsibilidade no seu caixa.</p>
+</div>
+</div>
+<div style="background:#fff;border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:16px;align-items:flex-start;border:1px solid #e4e6ec">
+<div style="width:48px;height:48px;border-radius:14px;background:#172A50;color:#fff;display:flex;align-items:center;justify-content:center;flex:none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 3v6h-6"/></svg></div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<h3 style="margin:0;font-family:Archivo,sans-serif;font-size:19px;color:#172A50">Reposição facilitada</h3>
+<p style="margin:0;font-size:15.5px;line-height:1.55;color:#444">Precisa de mais peças ou de novos tamanhos? A reposição segue o mesmo modelo aprovado.</p>
+</div>
+</div>
+<div style="background:#fff;border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:16px;align-items:flex-start;border:1px solid #e4e6ec">
+<div style="width:48px;height:48px;border-radius:14px;background:#172A50;color:#fff;display:flex;align-items:center;justify-content:center;flex:none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 3 7l9 5 9-5-9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 17 9 5 9-5"/></svg></div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<h3 style="margin:0;font-family:Archivo,sans-serif;font-size:19px;color:#172A50">Materiais de qualidade</h3>
+<p style="margin:0;font-size:15.5px;line-height:1.55;color:#444">Tecidos e aviamentos selecionados, com acabamento profissional em cada detalhe.</p>
+</div>
+</div>
+<div style="background:#fff;border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:16px;align-items:flex-start;border:1px solid #e4e6ec">
+<div style="width:48px;height:48px;border-radius:14px;background:#172A50;color:#fff;display:flex;align-items:center;justify-content:center;flex:none"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-3.5 8-10V5l-8-3-8 3v7c0 6.5 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+<div style="display:flex;flex-direction:column;gap:6px">
+<h3 style="margin:0;font-family:Archivo,sans-serif;font-size:19px;color:#172A50">Feito para durar</h3>
+<p style="margin:0;font-size:15.5px;line-height:1.55;color:#444">Peças resistentes, pensadas para a rotina intensa de trabalho e para manter a boa apresentação por mais tempo.</p>
+</div>
+</div>
+</div>
+<div style="margin-top:36px;display:flex;justify-content:center">
+<a href="https://wa.me/5531990694009?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20TRF%20Uniformes%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener" style="text-decoration:none;background:#172A50;color:#fff;font-weight:600;padding:16px 28px;border-radius:999px;font-size:16px">Agende uma visita pelo WhatsApp</a>
+</div>
+</div>
+</section>
+
+<section id="sobre" style="padding:88px 24px">
+<div style="max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:48px">
+<div style="flex:1 1 380px">
+<h2 style="margin:0;font-family:Archivo,sans-serif;font-weight:900;font-size:44px;line-height:1.05;letter-spacing:-1px;text-wrap:balance">Atendimento próximo, do primeiro contato à entrega.</h2>
+</div>
+<div style="flex:1 1 480px;display:flex;flex-direction:column;gap:16px;font-size:17px;line-height:1.6;color:#333">
+<p style="margin:0">A TRF Uniformes trabalha com um compromisso claro: tratar cada cliente de forma individual. Antes de propor qualquer solução, dedicamos tempo para entender a operação da sua empresa, o perfil de quem vai vestir as peças e a imagem que a sua marca precisa transmitir.</p>
+<p style="margin:0">Com um catálogo amplo e experiência no atendimento a diversos segmentos, indicamos a partir desse diagnóstico os tecidos, as modelagens e as técnicas de personalização mais adequados a cada necessidade, garantindo conforto, durabilidade e uma apresentação profissional da sua equipe.</p>
+<p style="margin:0">Durante todo o processo, você conta com acompanhamento dedicado: um contato direto com a nossa equipe, informações claras sobre cada etapa da produção e compromisso com os prazos acordados.</p>
+</div>
+</div>
+<div style="max-width:1240px;margin:56px auto 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px">
+
+<div style="background:#f4f4f1;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:10px">
+<div style="width:44px;height:44px;border-radius:12px;background:#172A50;color:#fff;display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3 4 6v4l3-1v12h10V9l3 1V6l-4-3a4 4 0 0 1-8 0Z"/></svg></div>
+<h3 style="margin:6px 0 0;font-family:Archivo,sans-serif;font-size:22px">Silk screen</h3>
+<p style="margin:0;font-size:16px;line-height:1.55;color:#444">Ideal para grandes quantidades, com cores vivas e alta durabilidade.</p>
+</div>
+
+<div style="background:#f4f4f1;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:10px">
+<div style="width:44px;height:44px;border-radius:12px;background:#172A50;color:#fff;display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3 4 6v4l3-1v12h10V9l3 1V6l-4-3a4 4 0 0 1-8 0Z"/></svg></div>
+<h3 style="margin:6px 0 0;font-family:Archivo,sans-serif;font-size:22px">Sublimação</h3>
+<p style="margin:0;font-size:16px;line-height:1.55;color:#444">Estampas fotográficas e full print, com cores sem limite.</p>
+</div>
+
+<div style="background:#f4f4f1;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:10px">
+<div style="width:44px;height:44px;border-radius:12px;background:#172A50;color:#fff;display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3 4 6v4l3-1v12h10V9l3 1V6l-4-3a4 4 0 0 1-8 0Z"/></svg></div>
+<h3 style="margin:6px 0 0;font-family:Archivo,sans-serif;font-size:22px">Bordado</h3>
+<p style="margin:0;font-size:16px;line-height:1.55;color:#444">Acabamento premium para polos e peças corporativas.</p>
+</div>
+
+</div>
+</section>
+
+<section id="como" style="background:#f4f4f1;padding:88px 24px">
+<div style="max-width:1240px;margin:0 auto">
+<h2 style="margin:0 0 10px;font-family:Archivo,sans-serif;font-weight:900;font-size:44px;letter-spacing:-1px">Como funciona</h2>
+<p style="margin:0 0 40px;font-size:17px;color:#444">Pedido mínimo de 15 peças · entrega em até 30 dias</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px">
+
+<div style="background:#fff;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:10px">
+<span style="font-family:Archivo,sans-serif;font-weight:900;font-size:40px;color:#172A50;line-height:1">1</span>
+<h3 style="margin:0;font-family:Archivo,sans-serif;font-size:21px">Orçamento</h3>
+<p style="margin:0;font-size:16px;line-height:1.55;color:#444">Chame no WhatsApp e conte o que você precisa.</p>
+</div>
+
+<div style="background:#fff;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:10px">
+<span style="font-family:Archivo,sans-serif;font-weight:900;font-size:40px;color:#172A50;line-height:1">2</span>
+<h3 style="margin:0;font-family:Archivo,sans-serif;font-size:21px">Aprovação</h3>
+<p style="margin:0;font-size:16px;line-height:1.55;color:#444">Enviamos o layout e as medidas para você aprovar.</p>
+</div>
+
+<div style="background:#fff;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:10px">
+<span style="font-family:Archivo,sans-serif;font-weight:900;font-size:40px;color:#172A50;line-height:1">3</span>
+<h3 style="margin:0;font-family:Archivo,sans-serif;font-size:21px">Produção</h3>
+<p style="margin:0;font-size:16px;line-height:1.55;color:#444">Confeccionamos com controle de qualidade em cada peça.</p>
+</div>
+
+<div style="background:#fff;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:10px">
+<span style="font-family:Archivo,sans-serif;font-weight:900;font-size:40px;color:#172A50;line-height:1">4</span>
+<h3 style="margin:0;font-family:Archivo,sans-serif;font-size:21px">Entrega</h3>
+<p style="margin:0;font-size:16px;line-height:1.55;color:#444">Seu pedido chega no prazo combinado, em todo o Brasil.</p>
+</div>
+
+</div>
+<div style="margin-top:40px;display:flex;justify-content:center">
+<a href="https://wa.me/5531990694009?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20TRF%20Uniformes%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener" style="text-decoration:none;background:#172A50;color:#fff;font-weight:600;padding:16px 28px;border-radius:999px;font-size:16px">Pronto para começar? Chame no WhatsApp</a>
+</div>
+</div>
+</section>
+
+<section id="portfolio" style="padding:88px 24px">
+<div style="max-width:1240px;margin:0 auto">
+<h2 style="margin:0 0 32px;font-family:Archivo,sans-serif;font-weight:900;font-size:44px;letter-spacing:-1px">Portfólio</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:16px">
+<figure style="margin:0;position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#e9e9e4">
+<img src="imagens/polo_tecnologica.jpg" alt="Camisa polo tecnológica azul-marinho com textura" style="width:100%;height:100%;object-fit:cover;object-position:center 30%;display:block">
+<figcaption style="position:absolute;left:12px;bottom:12px;background:rgba(17,17,17,.82);color:#fff;font-size:14px;font-weight:600;padding:8px 12px;border-radius:999px">Polo tecnológica</figcaption>
+</figure>
+<figure style="margin:0;position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#e9e9e4">
+<img src="imagens/solidaris.jpg" alt="Camisa social azul-marinho bordada Solidaris, com vivo azul claro" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block">
+<figcaption style="position:absolute;left:12px;bottom:12px;background:rgba(17,17,17,.82);color:#fff;font-size:14px;font-weight:600;padding:8px 12px;border-radius:999px">Camisa social bordada</figcaption>
+</figure>
+<figure style="margin:0;position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#e9e9e4">
+<img src="imagens/biomedicina.jpg" alt="Camiseta preta personalizada Biomedicina com estampa dourada e prata" style="width:100%;height:100%;object-fit:cover;object-position:center 40%;display:block">
+<figcaption style="position:absolute;left:12px;bottom:12px;background:rgba(17,17,17,.82);color:#fff;font-size:14px;font-weight:600;padding:8px 12px;border-radius:999px">Camiseta personalizada · Biomedicina</figcaption>
+</figure>
+<figure style="margin:0;position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#e9e9e4">
+<img src="imagens/calca.jpg" alt="Calça profissional cinza com elástico na cintura" style="width:100%;height:100%;object-fit:cover;object-position:center;display:block">
+<figcaption style="position:absolute;left:12px;bottom:12px;background:rgba(17,17,17,.82);color:#fff;font-size:14px;font-weight:600;padding:8px 12px;border-radius:999px">Calça profissional</figcaption>
+</figure>
+<figure style="margin:0;position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#e9e9e4">
+<img src="imagens/jaleco.jpg" alt="Jaleco azul royal com zíper e bolsos" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block">
+<figcaption style="position:absolute;left:12px;bottom:12px;background:rgba(17,17,17,.82);color:#fff;font-size:14px;font-weight:600;padding:8px 12px;border-radius:999px">Jaleco profissional</figcaption>
+</figure>
+<figure style="margin:0;position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#e9e9e4">
+<img src="imagens/calca_social.jpg" alt="Calça social feminina preta de cintura alta" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block">
+<figcaption style="position:absolute;left:12px;bottom:12px;background:rgba(17,17,17,.82);color:#fff;font-size:14px;font-weight:600;padding:8px 12px;border-radius:999px">Calça social feminina</figcaption>
+</figure>
+<figure style="margin:0;position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#e9e9e4">
+<img src="imagens/bermuda.jpg" alt="Bermuda tática azul-marinho em tecido ripstop" style="width:100%;height:100%;object-fit:cover;object-position:center;display:block">
+<figcaption style="position:absolute;left:12px;bottom:12px;background:rgba(17,17,17,.82);color:#fff;font-size:14px;font-weight:600;padding:8px 12px;border-radius:999px">Bermuda tática</figcaption>
+</figure>
+<figure style="margin:0;position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#e9e9e4">
+<img src="imagens/camisa_social_ml.jpg" alt="Camisa social masculina azul-clara de manga longa com logo bordada no peito" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block">
+<figcaption style="position:absolute;left:12px;bottom:12px;background:rgba(17,17,17,.82);color:#fff;font-size:14px;font-weight:600;padding:8px 12px;border-radius:999px">Camisa social manga longa</figcaption>
+</figure>
+<figure style="margin:0;position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#e9e9e4">
+<img src="imagens/polo_piquet.jpg" alt="Camisa polo piquet off-white" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block">
+<figcaption style="position:absolute;left:12px;bottom:12px;background:rgba(17,17,17,.82);color:#fff;font-size:14px;font-weight:600;padding:8px 12px;border-radius:999px">Camisa polo piquet</figcaption>
+</figure>
+<figure style="margin:0;position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;background:#e9e9e4">
+<img src="imagens/camisa_malha.jpg" alt="Camisa de malha de algodão off-white, gola redonda" style="width:100%;height:100%;object-fit:cover;object-position:center top;display:block">
+<figcaption style="position:absolute;left:12px;bottom:12px;background:rgba(17,17,17,.82);color:#fff;font-size:14px;font-weight:600;padding:8px 12px;border-radius:999px">Camisa de malha de algodão</figcaption>
+</figure>
+</div>
+</div>
+</section>
+
+<section id="depoimentos" style="background:#172A50;color:#fff;padding:88px 24px">
+<div style="max-width:1240px;margin:0 auto">
+<h2 style="margin:0 0 32px;font-family:Archivo,sans-serif;font-weight:900;font-size:44px;letter-spacing:-1px">O que dizem nossos clientes</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px">
+
+<figure style="margin:0;background:#22386A;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:18px">
+<div aria-label="5 de 5 estrelas" role="img" style="color:#F5B82E;font-size:20px;letter-spacing:2px">★★★★★</div>
+<blockquote style="margin:0;font-size:17px;line-height:1.6;color:#e4e5ea;flex:1">“Fizemos uma primeira compra de uniformes e ficamos totalmente satisfeitos com a empresa. Do atendimento impecável da Thalita ao produto que superou nossa expectativa.”</blockquote>
+<figcaption style="display:flex;flex-direction:column;gap:2px"><span style="font-size:16px;font-weight:600;color:#fff">Secretaria Gearpe</span><span style="font-size:13px;color:#aab0bd">Avaliação no Google</span></figcaption>
+</figure>
+
+<figure style="margin:0;background:#22386A;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:18px">
+<div aria-label="5 de 5 estrelas" role="img" style="color:#F5B82E;font-size:20px;letter-spacing:2px">★★★★★</div>
+<blockquote style="margin:0;font-size:17px;line-height:1.6;color:#e4e5ea;flex:1">“Gostamos muito do processo criativo, a cor ficou excelente e as blusas bem ajustadas, ótimo atendimento da Thalita Rocha.”</blockquote>
+<figcaption style="display:flex;flex-direction:column;gap:2px"><span style="font-size:16px;font-weight:600;color:#fff">Lucas Soares</span><span style="font-size:13px;color:#aab0bd">Avaliação no Google</span></figcaption>
+</figure>
+
+<figure style="margin:0;background:#22386A;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:18px">
+<div aria-label="5 de 5 estrelas" role="img" style="color:#F5B82E;font-size:20px;letter-spacing:2px">★★★★★</div>
+<blockquote style="margin:0;font-size:17px;line-height:1.6;color:#e4e5ea;flex:1">“Excelente experiência. Atendimento diferenciado, serviço de qualidade e muito profissionalismo. Recomendo demais!”</blockquote>
+<figcaption style="display:flex;flex-direction:column;gap:2px"><span style="font-size:16px;font-weight:600;color:#fff">Mateus Lima</span><span style="font-size:13px;color:#aab0bd">Avaliação no Google</span></figcaption>
+</figure>
+
+</div>
+</div>
+</section>
+
+<footer style="background:#0F1D3A;color:#c9ccd6;padding:56px 24px 32px">
+<div style="max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:32px;justify-content:space-between">
+<div style="display:flex;flex-direction:column;gap:8px">
+<img src="imagens/trf_logo_branco.png" alt="TRF Uniformes" style="height:72px;width:auto;display:block;margin-bottom:6px">
+<span style="font-size:15px">Qualidade que veste o seu negócio.</span>
+</div>
+<div style="display:flex;flex-direction:column;gap:8px;font-size:15px">
+<span style="color:#fff;font-weight:600">Contato</span>
+<a href="https://wa.me/5531990694009?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20TRF%20Uniformes%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener" style="text-decoration:none">WhatsApp: (31) 99069-4009</a>
+<a href="mailto:thalitaleal.contato@gmail.com" style="text-decoration:none">E-mail: thalitaleal.contato@gmail.com</a>
+<a href="https://instagram.com/trfuniformes" target="_blank" rel="noopener" style="text-decoration:none">Instagram: @trfuniformes</a>
+<span>Atendemos BH, região metropolitana e todo o Brasil</span>
+</div>
+</div>
+<p style="max-width:1240px;margin:40px auto 0;font-size:13px;color:#8a8f9c">© 2026 TRF Uniformes. Todos os direitos reservados.</p>
+</footer>
+<div style="position:fixed;right:20px;bottom:20px;z-index:50;display:flex;flex-direction:column;gap:12px">
+<a href="https://instagram.com/trfuniformes" target="_blank" rel="noopener" aria-label="Instagram da TRF Uniformes" title="Instagram" style="width:56px;height:56px;border-radius:999px;background:linear-gradient(45deg,#F58529,#DD2A7B 50%,#8134AF);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.25)"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></a>
+<a href="https://wa.me/5531990694009?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20TRF%20Uniformes%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento." target="_blank" rel="noopener" aria-label="Falar com a TRF no WhatsApp" title="WhatsApp" style="width:60px;height:60px;border-radius:999px;background:#25D366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.25)"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 20.5l1.3-4.2A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 8.5c.2-.5.6-.6 1-.5l.7 1.6c.1.3 0 .5-.2.7l-.5.5c.5 1.1 1.4 2 2.5 2.5l.5-.5c.2-.2.4-.3.7-.2l1.6.7c.1.4 0 .8-.5 1-1 .5-2.3.3-3.8-.8a8 8 0 0 1-2.2-2.2C8.7 10.8 8.5 9.5 9 8.5z" fill="currentColor" stroke="none"/></svg></a>
+</div>
+</div>
+<script>
+document.addEventListener('click', function (e) {
+  var a = e.target.closest ? e.target.closest('a') : null;
+  if (!a || typeof gtag !== 'function') return;
+  var h = a.getAttribute('href') || '';
+  if (h.indexOf('wa.me/') > -1) { gtag('event', 'whatsapp_click', { link_text: (a.textContent || a.getAttribute('aria-label') || '').trim() }); }
+  else if (h.indexOf('mailto:') === 0) { gtag('event', 'email_click'); }
+  else if (h.indexOf('instagram.com') > -1) { gtag('event', 'instagram_click'); }
+});
+</script>
+</body>
+</html>
